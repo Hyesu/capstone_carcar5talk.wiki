@@ -31,3 +31,4 @@
 > bluez-test-input connect XX:XX:XX:XX:XX:XX
 > * node js에서 serial 통신
 > https://github.com/eelcocramer/node-bluetooth-serial-port
+***
