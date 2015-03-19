@@ -29,4 +29,5 @@
 > * 커맨드라인에서 연결
 > bluez-test-XXXX 명령어로 연결
 > bluez-test-input connect XX:XX:XX:XX:XX:XX
-> node js에서 serial 통신(https://github.com/eelcocramer/node-bluetooth-serial-port)
+> *node js에서 serial 통신
+> (https://github.com/eelcocramer/node-bluetooth-serial-port)
