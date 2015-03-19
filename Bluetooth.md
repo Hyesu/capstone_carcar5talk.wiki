@@ -25,17 +25,20 @@
 >
 > 이 때 검색된 장비의 hardware address 확인
 > * pairing
+>
 > `bluez-simple-agent hci0 XX:XX:XX:XX:XX:XX`
 > 여기에서 PIN을 물어본다.
 > 사실 여기까지만 진행하면 다른 앱에서 연결해서 사용할 수 있다.
 > pin번호 입력까지 자동으로 하도록 스크립트 만들어 주면 좋을듯
 > 내가 연결하고자하는 장치의 PIN은 대부분 0000 아니면 1234라...
 > * 그리고 신뢰하는 장치로 추가 (사실 이 단계는 하지 않아도 됨.)
+>
 > `bluez-test-device trusted XX:XX:XX:XX:XX:XX yes`
 
 3. 연결(connect)
 > * 커맨드라인에서 연결
 > bluez-test-XXXX 명령어로 연결
+>
 > `bluez-test-input connect XX:XX:XX:XX:XX:XX`
 > * node js에서 serial 통신
 > (https://github.com/eelcocramer/node-bluetooth-serial-port)
