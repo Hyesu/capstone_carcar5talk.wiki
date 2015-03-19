@@ -9,9 +9,9 @@
 > GUI 지원X (에러메시지는 생략, 나중에 붙여넣기)
 > 커맨드라인에서 페어링하고 다른 응용프로그램에서 연결해서 사용한다.
 > * dbus 활성화
-> update-rc.d -f dbus defaults
+> `update-rc.d -f dbus defaults`
 > * 재부팅
-> sudo reboot
+> `sudo reboot`
 > * bluetooth 장비 확인
 > lsusb
 > hcitool scan
