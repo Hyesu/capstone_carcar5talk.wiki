@@ -1,5 +1,4 @@
 # Raspberry Pi
-
 1. Bluetooth를 사용하기 위한 소프트웨어를 설치한다.
 
 `sudo apt-get update`
@@ -8,7 +7,13 @@
 
 lsusb로 USB에 연결된 bluetooth 동글이 잘 인식되는지 확인하고, hcitool scan으로 검색된 블루투스 장비들을 확인한다.
 
-2. 페어링(pairing) 
+2. 페어링(pairing)
+
+3. 연결(connect)
+
+
+
+2. 
 x-windows에서 blueman GUI를 사용한 페어링은 잘 안된다.
 GUI가 나오지 않는다! (에러메시지는 생략하고. 나중에 붙여넣어야지.)
 그래서 커맨드라인에서 페어링하고 다른 응용프로그램에서 연결해서 사용한다.
@@ -35,7 +40,7 @@ pin번호 입력까지 자동으로 하도록 스크립트 만들어둬도 될 �
 bluez-test-device trusted XX:XX:XX:XX:XX:XX yes
  
  
-3. 연결(connect)
+3. 
  
 - 커맨드라인에서 연결
 bluez-test-XXXX 명령어로 연결.
