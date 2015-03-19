@@ -27,6 +27,7 @@
 > * pairing
 >
 > `bluez-simple-agent hci0 XX:XX:XX:XX:XX:XX`
+>
 > 여기에서 PIN을 물어본다.
 > 사실 여기까지만 진행하면 다른 앱에서 연결해서 사용할 수 있다.
 > pin번호 입력까지 자동으로 하도록 스크립트 만들어 주면 좋을듯
