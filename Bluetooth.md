@@ -2,7 +2,8 @@
 1. Bluetooth를 사용하기 위한 소프트웨어를 설치한다.
 
 `sudo apt-get update
-``sudo apt-get install bluetooth bluez-utils blueman`
+`
+`sudo apt-get install bluetooth bluez-utils blueman`
 
 lsusb로 USB에 연결된 bluetooth 동글이 잘 인식되는지 확인하고, hcitool scan으로 검색된 블루투스 장비들을 확인한다.
  
