@@ -7,3 +7,6 @@ http://arsviator.blogspot.kr/2009/06/%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%98-%EC%83
 3. Raspberry Pi Bluetooth pairing module
 http://www.raspberrypi.org/forums/viewtopic.php?p=521067
 http://www.rasplay.org/?p=9928
+
+4. Android Bluetooth
+http://www.hardroid.net/archives/190
