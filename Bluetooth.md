@@ -20,9 +20,9 @@
 > * bluetooth 장비 확인
 >
 > `lsusb`
-
+>
 > `hcitool scan`
-
+>
 > 이 때 검색된 장비의 hardware address 확인
 > * pairing
 > `bluez-simple-agent hci0 XX:XX:XX:XX:XX:XX`
