@@ -9,4 +9,3 @@ http://www.raspberrypi.org/forums/viewtopic.php?p=521067
 http://www.rasplay.org/?p=9928
 
 4. Android Bluetooth
-http://www.hardroid.net/archives/190
