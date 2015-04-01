@@ -9,5 +9,6 @@ This Wiki for **CarTalk System**
 1.5. System Structure  
 1.6. System Functional Requirements  
 2. Implementation  
-2.1. Bluetooth  
+2.1. Hardware  
+2.2. Bluetooth  
 3. Reference  
