@@ -10,5 +10,4 @@ This Wiki for **CarTalk System**
 1.6. System Functional Requirements  
 2. Implementation  
 2.1. Bluetooth  
-2.2. GPS Module  
 3. Reference  
