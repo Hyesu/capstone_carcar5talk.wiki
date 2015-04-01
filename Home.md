@@ -11,4 +11,5 @@ This Wiki for **CarTalk System**
 2. Implementation  
 2.1. Hardware  
 2.2. Bluetooth  
+2.3. Detecting Accident  
 3. Reference  
