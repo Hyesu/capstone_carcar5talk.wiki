@@ -12,4 +12,6 @@ This Wiki for **CarTalk System**
 2.1. Hardware  
 2.2. Bluetooth  
 2.3. Detecting Accident  
+2.4. Protocol between Raspberry Pis  
+2.5. Protocol between Raspberry Pi and Android  
 3. Reference  
