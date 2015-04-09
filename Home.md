@@ -14,4 +14,5 @@ This Wiki for **CarTalk System**
 2.3. Detecting Accident  
 2.4. Protocol between Raspberry Pis  
 2.5. Protocol between Raspberry Pi and Android  
+2.6. Ad-hoc Network   
 3. Reference  
